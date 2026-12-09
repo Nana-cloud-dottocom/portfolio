@@ -1,0 +1,118 @@
+@charset "UTF-8";
+@use "variables" as *;
+@use "mixin" as *;
+
+// =========================================================
+// Common parts
+// =========================================================
+.main {
+  width: 100%;
+  padding-top: 80px;
+  background-color: $c-bg;
+}
+
+.section {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 80px 24px;
+  scroll-margin-top: 80px;
+
+  @include md {
+    padding-left: 48px;
+    padding-right: 48px;
+  }
+
+  &--lg {
+    padding-top: 96px;
+    padding-bottom: 96px;
+  }
+}
+
+.divider {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+
+  @include md {
+    padding: 0 48px;
+  }
+
+  &::before {
+    content: "";
+    display: block;
+    border-top: 1px solid $c-line;
+  }
+}
+
+.section-head {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 48px;
+  text-align: center;
+
+  &__en {
+    font-family: $f-en;
+    font-size: 32px;
+    line-height: 40px;
+    letter-spacing: -0.01em;
+    font-weight: 700;
+    color: $c-text;
+  }
+
+  &__ja {
+    @include heading-sm;
+    font-size: 16px;
+    line-height: 28px;
+    letter-spacing: 0.03em;
+    color: $c-sub;
+  }
+}
+
+.card {
+  background-color: $c-bg;
+  border: 1px solid $c-line;
+  transition: border-color 0.2s;
+
+  &:hover {
+    border-color: $c-main;
+  }
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 48px;
+  padding: 0 24px;
+  font-family: $f-ja;
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  color: #fff;
+  background-color: $c-accent;
+  border: 1px solid $c-accent;
+  border-radius: 9999px;
+  transition: all 0.2s;
+
+  &:hover {
+    background-color: #fff;
+    color: $c-accent;
+  }
+
+  &--hero {
+    @include label-nav;
+    width: 160px;
+    font-size: 16px;
+    font-weight: 600;
+    text-transform: none;
+    letter-spacing: 0.08em;
+  }
+
+  &--wide {
+    padding: 0 40px;
+  }
+}

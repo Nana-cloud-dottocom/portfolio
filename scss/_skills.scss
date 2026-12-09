@@ -1,0 +1,41 @@
+@charset "UTF-8";
+@use "common";
+@use "variables" as *;
+@use "mixin" as *;
+
+// =========================================================
+// Skills
+// =========================================================
+.skills {
+  &__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+
+    @include md {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    @include lg {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+}
+
+.skill-card {
+  padding: 28px;
+
+  &__num {
+    @include label-code;
+    display: block;
+    margin-bottom: 16px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid $c-line-light;
+    font-weight: 700;
+    color: $c-main;
+  }
+
+  &__title {
+    @include heading-sm;
+    margin-bottom: 8px;
+  }
+}

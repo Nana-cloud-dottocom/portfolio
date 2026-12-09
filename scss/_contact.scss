@@ -1,0 +1,29 @@
+@charset "UTF-8";
+@use "common";
+@use "variables" as *;
+@use "mixin" as *;
+
+// =========================================================
+// Contact
+// =========================================================
+.contact {
+  &__inner {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  &__text {
+    max-width: 672px;
+    margin: 0 auto 40px;
+    font-family: $f-ja;
+    font-size: 16px;
+    line-height: 1.625;
+    letter-spacing: 0.03em;
+    color: $c-sub;
+  }
+
+  .section-head--contact {
+    margin-bottom: 48px;
+  }
+}

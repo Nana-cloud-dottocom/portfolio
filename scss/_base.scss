@@ -1,0 +1,45 @@
+@charset "UTF-8";
+@use "variables" as *;
+@use "mixin" as *;
+
+
+// =========================================================
+// Base
+// =========================================================
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: $c-bg;
+  color: $c-text;
+  overscroll-behavior: none;
+  @include body-md;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  text-decoration: none;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+::-webkit-scrollbar {
+  display: none;
+}

@@ -1,0 +1,51 @@
+@charset "UTF-8";
+@use "variables" as *;
+
+// =========================================================
+// Mixins
+// =========================================================
+@mixin md {
+  @media (min-width: $bp-md) {
+    @content;
+  }
+}
+@mixin lg {
+  @media (min-width: $bp-lg) {
+    @content;
+  }
+}
+@mixin xl {
+  @media (min-width: $bp-xl) {
+    @content;
+  }
+}
+
+@mixin label-nav {
+  font-family: $f-en;
+  font-size: 13px;
+  line-height: 18px;
+  letter-spacing: 0.08em;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+@mixin label-code {
+  font-family: $f-en;
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0.1em;
+  font-weight: 600;
+}
+@mixin heading-sm {
+  font-family: $f-ja;
+  font-size: 18px;
+  line-height: 28px;
+  letter-spacing: 0.01em;
+  font-weight: 600;
+}
+@mixin body-md {
+  font-family: $f-ja;
+  font-size: 14px;
+  line-height: 24px;
+  letter-spacing: 0.03em;
+  font-weight: 400;
+}

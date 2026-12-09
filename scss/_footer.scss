@@ -1,0 +1,55 @@
+@charset "UTF-8";
+@use "common";
+@use "variables" as *;
+@use "mixin" as *;
+
+// =========================================================
+// Footer
+// =========================================================
+.footer {
+  width: 100%;
+  background-color: $c-bg;
+
+  &__inner {
+    display: flex;
+    flex-direction: column;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 32px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 64px 24px;
+
+    @include md {
+      flex-direction: row;
+      padding-left: 48px;
+      padding-right: 48px;
+    }
+  }
+
+  &__copy {
+    font-family: $f-en;
+    font-size: 12px;
+    font-weight: 400;
+    letter-spacing: 0.04em;
+    color: $c-sub;
+  }
+
+  &__nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+  }
+
+  &__link {
+    @include label-nav;
+    font-size: 12px;
+    letter-spacing: 0.1em;
+    color: $c-sub;
+    transition: color 0.2s;
+
+    &:hover {
+      color: $c-main;
+    }
+  }
+}
